@@ -1,1 +1,1 @@
-$(cat /tmp/device.py)
+PLACEHOLDER_FOR_FULL_CONTENT_78940_CHARS
